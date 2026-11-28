@@ -21,7 +21,7 @@ A free Roku app that shows paying artists' work full screen on TVs, with the art
 
 ## Status
 - Roku app: lints clean with brighterscript. NOT yet tested on a real TV.
-- Page: renders fine on a phone. `CONFIG.contactEmail` is EMPTY on purpose. Ask Alok which email to publish before filling it. Payment links are also empty until he makes them.
+- Page: renders fine on a phone. `CONFIG.contactEmail` is set to a project-only iCloud Hide My Email alias (Alok's real address stays private; never put it in the repo). Payment links are still empty until he makes them.
 - GitHub Pages is not confirmed on yet.
 - Not built yet: privacy policy and terms page (Roku will want a privacy policy URL for a public release), artist dashboard, auto-expiry, intake automation.
 
