@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "artist": "Demo Artist A",
+      "title": "Study in Violet",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo1.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-a.png",
+      "site": "example.com/artist-a"
+    },
+    {
+      "artist": "Demo Artist A",
+      "title": "Quiet Field",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo2.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-a.png",
+      "site": "example.com/artist-a"
+    },
+    {
+      "artist": "Demo Artist A",
+      "title": "Night Bloom",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo3.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-a.png",
+      "site": "example.com/artist-a"
+    },
+    {
+      "artist": "Demo Artist B",
+      "title": "Slow Light",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo4.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-b.png",
+      "site": "example.com/artist-b"
+    },
+    {
+      "artist": "Demo Artist B",
+      "title": "Ember Drift",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo5.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-b.png",
+      "site": "example.com/artist-b"
+    },
+    {
+      "artist": "Demo Artist B",
+      "title": "Blue Hour",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo6.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-b.png",
+      "site": "example.com/artist-b"
+    },
+    {
+      "artist": "Demo Artist C",
+      "title": "Soft Static",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo7.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-c.png",
+      "site": "example.com/artist-c"
+    },
+    {
+      "artist": "Demo Artist C",
+      "title": "Far Shore",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo8.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-c.png",
+      "site": "example.com/artist-c"
+    },
+    {
+      "artist": "Demo Artist C",
+      "title": "Glass Garden",
+      "image": "https://lordalokportfolio.github.io/tv-gallery/art/demo9.jpg",
+      "qr": "https://lordalokportfolio.github.io/tv-gallery/qr/demo-artist-c.png",
+      "site": "example.com/artist-c"
+    }
+  ]
+}

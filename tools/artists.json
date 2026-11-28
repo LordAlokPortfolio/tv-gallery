@@ -1,0 +1,8 @@
+[
+  {"artist": "Demo Artist A", "link": "https://example.com/artist-a",
+   "images": [{"title": "Study in Violet", "file": "demo1.jpg"}, {"title": "Quiet Field", "file": "demo2.jpg"}, {"title": "Night Bloom", "file": "demo3.jpg"}]},
+  {"artist": "Demo Artist B", "link": "https://example.com/artist-b",
+   "images": [{"title": "Slow Light", "file": "demo4.jpg"}, {"title": "Ember Drift", "file": "demo5.jpg"}, {"title": "Blue Hour", "file": "demo6.jpg"}]},
+  {"artist": "Demo Artist C", "link": "https://example.com/artist-c",
+   "images": [{"title": "Soft Static", "file": "demo7.jpg"}, {"title": "Far Shore", "file": "demo8.jpg"}, {"title": "Glass Garden", "file": "demo9.jpg"}]}
+]

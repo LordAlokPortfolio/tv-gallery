@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put your art on TVs | TV Gallery</title>
+<meta name="description" content="A small free gallery app for Roku TVs. Artists choose their own pieces, keep ownership and sell on their own page.">
+<style>
+  :root { --bg:#0f1117; --card:#171a23; --line:#2a2f3d; --text:#eceff6; --mute:#9aa3b8; --gold:#d6aa46; --ok:#5ec48a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 18px 80px; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 8px 0 12px; }
+  h2 { font-size: 1.25rem; margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+  .mute { color: var(--mute); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin: 18px 0; }
+  .badge { display:inline-block; font-size:.8rem; color:var(--gold); border:1px solid var(--gold); border-radius:99px; padding:2px 10px; margin-bottom:10px; }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .price { display:flex; gap:12px; flex-wrap:wrap; }
+  .price div { flex:1 1 200px; border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .price strong { font-size:1.4rem; display:block; }
+  label { display:block; font-weight:600; margin: 14px 0 6px; }
+  input[type=text], input[type=email], input[type=url], textarea { width:100%; background:#0d0f15; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:11px 12px; font:inherit; }
+  input:focus, textarea:focus { outline: 2px solid var(--gold); }
+  .check { display:flex; gap:10px; align-items:flex-start; font-weight:400; margin: 12px 0; }
+  .check input { margin-top:6px; transform: scale(1.2); }
+  button { background:var(--gold); color:#1b1503; border:0; border-radius:12px; padding:14px 20px; font:inherit; font-weight:700; width:100%; cursor:pointer; margin-top:10px; }
+  button:disabled { opacity:.5; cursor: default; }
+  .msg { margin-top:12px; padding:12px; border-radius:10px; display:none; }
+  .msg.ok { display:block; background:#12261b; border:1px solid var(--ok); }
+  .msg.err { display:block; background:#2a1717; border:1px solid #c45e5e; }
+  .small { font-size:.88rem; color:var(--mute); }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+
+<span class="badge">Early stage, founding artists welcome</span>
+<h1>Put your art on TVs, the way you post it online.</h1>
+<p class="mute">TV Gallery is a free Roku app that shows artists' work full screen on living room and venue TVs. Viewers do nothing but watch. If they like a piece, a small QR code takes them to your own page, where you set the price.</p>
+
+<div class="card">
+  <h2>How it works</h2>
+  <ol>
+    <li>Pick at least 5 of your pieces. Your choice, any size you are happy to show.</li>
+    <li>We check them, then add you to the rotation. Every artist gets equal screen time.</li>
+    <li>Your name and a QR code to your page appear on each piece.</li>
+  </ol>
+  <p class="small" style="margin-top:12px">Honest note: this is a new app. We cannot promise a number of viewers. We will show you how many people scan your code, so you can judge for yourself.</p>
+</div>
+
+<div class="card">
+  <h2>Price</h2>
+  <div class="price">
+    <div><strong id="pSmall">CA$19 / year</strong>Up to 10 pieces</div>
+    <div><strong id="pBig">CA$39 / year</strong>Up to 50 pieces</div>
+  </div>
+  <p style="margin-top:12px"><strong>Founding artists:</strong> the first year is free for the first 5 artists, and your price is locked after that. In return we ask for a photo of your art on a real TV and permission to share your scan count.</p>
+</div>
+
+<div class="card">
+  <h2>Our promise</h2>
+  <ul>
+    <li>One price, shown up front. No intro price that jumps later.</li>
+    <li>Cancel any time at no cost. Your art simply stops playing at the end of the paid year.</li>
+    <li>We email you 14 days before any renewal. No surprise charges.</li>
+    <li>You keep ownership. Nothing is exclusive, and you can sell anywhere.</li>
+    <li>We remove your work within 24 hours if you ask.</li>
+    <li>Your scan counts are yours to see and keep.</li>
+    <li>We never sell your work, and we never sell viewers' data. We do not collect viewers' names or emails.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Apply</h2>
+  <form id="f" novalidate>
+    <label for="name">Your name or studio name</label>
+    <input id="name" type="text" autocomplete="name" required>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" required>
+
+    <label for="site">Your store or page (the QR code opens this)</label>
+    <input id="site" type="url" placeholder="https://" required>
+
+    <label>Links to at least 5 images (Google Drive, Dropbox or any share link)</label>
+    <div id="imgs"></div>
+    <p class="small">Use sharing links that anyone can open. Wide images (16:9) fill a TV best, but any shape works.</p>
+
+    <label for="note">Anything else we should know? (optional)</label>
+    <textarea id="note" rows="3"></textarea>
+
+    <label class="check"><input id="own" type="checkbox"> <span>I made these images, or I have the right to share them, and I allow TV Gallery to show them on TVs and in the app. I keep ownership and can ask for removal at any time.</span></label>
+    <label class="check"><input id="terms" type="checkbox"> <span>I have read the promise above and understand there is no guaranteed audience.</span></label>
+
+    <button id="go" type="submit">Send my application</button>
+    <div id="msg" class="msg"></div>
+  </form>
+  <p class="small" id="payNote" style="display:none; margin-top:14px">After approval, if you are not a founding artist, you can pay the yearly fee: <a id="payLink" href="#" style="display:none">by card</a><span id="paySep" style="display:none"> or </span><a id="paypalLink" href="#" style="display:none">with PayPal</a>.</p>
+</div>
+
+<p class="small">TV Gallery is independent and not affiliated with or endorsed by Roku. Roku is a trademark of Roku, Inc.
+We keep your application details only to set you up and to contact you about your account.
+To ask for removal of your work or details, email <span id="contactShow"></span>.</p>
+
+</main>
+
+<script>
+// ---- Set these before you publish the page ----
+var CONFIG = {
+  brand: "TV Gallery",
+  contactEmail: "",      // where applications are emailed (used if no endpoint below)
+  submitEndpoint: "",    // optional: a form service URL that accepts a POST, e.g. from Formspree
+  paymentLink: "",       // optional: your Stripe Payment Link (card)
+  paypalLink: "",        // optional: your PayPal subscription or payment link
+  priceSmall: "CA$19 / year",
+  priceBig: "CA$39 / year"
+};
+// -----------------------------------------------
+
+(function () {
+  var imgs = document.getElementById("imgs");
+  for (var i = 1; i <= 10; i++) {
+    var inp = document.createElement("input");
+    inp.type = "url";
+    inp.placeholder = "Image link " + i + (i <= 5 ? " (required)" : " (optional)");
+    inp.className = "img";
+    inp.style.marginBottom = "8px";
+    imgs.appendChild(inp);
+  }
+  document.getElementById("pSmall").textContent = CONFIG.priceSmall;
+  document.getElementById("pBig").textContent = CONFIG.priceBig;
+  document.getElementById("contactShow").textContent = CONFIG.contactEmail || "the address on this page";
+  if (CONFIG.paymentLink || CONFIG.paypalLink) {
+    document.getElementById("payNote").style.display = "block";
+    if (CONFIG.paymentLink) { var a = document.getElementById("payLink"); a.href = CONFIG.paymentLink; a.style.display = "inline"; }
+    if (CONFIG.paypalLink) { var b = document.getElementById("paypalLink"); b.href = CONFIG.paypalLink; b.style.display = "inline"; }
+    if (CONFIG.paymentLink && CONFIG.paypalLink) document.getElementById("paySep").style.display = "inline";
+  }
+
+  var f = document.getElementById("f");
+  var msg = document.getElementById("msg");
+  var go = document.getElementById("go");
+
+  function show(kind, text) { msg.className = "msg " + kind; msg.textContent = text; }
+  function isUrl(s) { return /^https?:\/\/\S+\.\S+/i.test(s); }
+
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var email = document.getElementById("email").value.trim();
+    var site = document.getElementById("site").value.trim();
+    var note = document.getElementById("note").value.trim();
+    var links = [].slice.call(document.querySelectorAll(".img")).map(function (x) { return x.value.trim(); }).filter(Boolean);
+
+    if (!name || !/^\S+@\S+\.\S+$/.test(email)) return show("err", "Please enter your name and a valid email.");
+    if (!isUrl(site)) return show("err", "Please enter the link to your store or page, starting with https://");
+    if (links.length < 5 || !links.every(isUrl)) return show("err", "Please add at least 5 image links, each starting with https://");
+    if (!document.getElementById("own").checked) return show("err", "Please confirm you have the right to share these images.");
+    if (!document.getElementById("terms").checked) return show("err", "Please confirm you have read the promise.");
+
+    var payload = { name: name, email: email, site: site, images: links.join("\n"), note: note,
+                    ownership_confirmed: "yes", sent_at: new Date().toISOString() };
+
+    if (CONFIG.submitEndpoint) {
+      go.disabled = true;
+      fetch(CONFIG.submitEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) })
+        .then(function (r) { if (!r.ok) throw new Error("bad"); show("ok", "Thank you. We will review your pieces and email you within a few days."); f.reset(); })
+        .catch(function () { show("err", "Sorry, that did not send. Please try again, or email " + (CONFIG.contactEmail || "us") + " directly."); })
+        .then(function () { go.disabled = false; });
+    } else if (CONFIG.contactEmail) {
+      var body = "Name: " + name + "\nEmail: " + email + "\nPage: " + site + "\n\nImages:\n" + payload.images + "\n\nNote: " + note + "\n\nOwnership confirmed: yes";
+      window.location.href = "mailto:" + encodeURIComponent(CONFIG.contactEmail) + "?subject=" + encodeURIComponent(CONFIG.brand + " application: " + name) + "&body=" + encodeURIComponent(body);
+      show("ok", "Your email app should open with your application ready. Please press send there.");
+    } else {
+      show("err", "This page is not set up to receive applications yet.");
+    }
+  });
+})();
+</script>
+</body>
+</html>
