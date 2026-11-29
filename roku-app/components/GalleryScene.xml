@@ -5,10 +5,10 @@
         <Rectangle id="bg" color="0x000000FF" width="1280" height="720" />
         <Poster id="pa" translation="[0,0]" width="1280" height="720" loadDisplayMode="scaleToZoom" scaleRotateCenter="[640,360]" />
         <Poster id="pb" translation="[0,0]" width="1280" height="720" loadDisplayMode="scaleToZoom" scaleRotateCenter="[640,360]" opacity="0.01" />
-        <Rectangle id="qrBg" color="0xFFFFFFFF" translation="[1066,436]" width="188" height="188" visible="false" />
-        <Poster id="qr" translation="[1072,442]" width="176" height="176" loadDisplayMode="scaleToFit" visible="false" />
+        <Rectangle id="qrBg" color="0xFFFFFFFF" translation="[984,394]" width="232" height="232" visible="false" />
+        <Poster id="qr" translation="[990,400]" width="220" height="220" loadDisplayMode="scaleToFit" visible="false" />
         <Rectangle id="bar" color="0x000000AA" translation="[0,650]" width="1280" height="70" />
-        <Label id="credit" translation="[30,668]" width="1220" height="40" color="0xFFFFFFFF" wrap="false" text="Loading gallery..." />
+        <Label id="credit" translation="[64,668]" width="1152" height="40" color="0xFFFFFFFF" wrap="false" text="Loading gallery..." />
 
         <Animation id="zoomA" duration="34" easeFunction="linear">
             <Vector2DFieldInterpolator fieldToInterp="pa.scale" key="[0.0, 1.0]" keyValue="[[1.0, 1.0], [1.12, 1.12]]" />
