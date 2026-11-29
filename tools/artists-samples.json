@@ -1,0 +1,44 @@
+[
+  {
+    "artist": "TV Gallery",
+    "link": "https://lordalokportfolio.github.io/tv-gallery/",
+    "images": [
+      {
+        "title": "Sample art",
+        "file": "demo1.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo2.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo3.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo4.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo5.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo6.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo7.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo8.jpg"
+      },
+      {
+        "title": "Sample art",
+        "file": "demo9.jpg"
+      }
+    ]
+  }
+]

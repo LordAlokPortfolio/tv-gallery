@@ -2,67 +2,67 @@
   "version": 1,
   "items": [
     {
-      "artist": "Demo Artist A",
-      "title": "Study in Violet",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo1.jpg",
-      "qr": "pkg:/qr/a.png",
-      "site": "example.com/artist-a"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist A",
-      "title": "Quiet Field",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo2.jpg",
-      "qr": "pkg:/qr/a.png",
-      "site": "example.com/artist-a"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist A",
-      "title": "Night Bloom",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo3.jpg",
-      "qr": "pkg:/qr/a.png",
-      "site": "example.com/artist-a"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist B",
-      "title": "Slow Light",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo4.jpg",
-      "qr": "pkg:/qr/b.png",
-      "site": "example.com/artist-b"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist B",
-      "title": "Ember Drift",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo5.jpg",
-      "qr": "pkg:/qr/b.png",
-      "site": "example.com/artist-b"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist B",
-      "title": "Blue Hour",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo6.jpg",
-      "qr": "pkg:/qr/b.png",
-      "site": "example.com/artist-b"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist C",
-      "title": "Soft Static",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo7.jpg",
-      "qr": "pkg:/qr/c.png",
-      "site": "example.com/artist-c"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist C",
-      "title": "Far Shore",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo8.jpg",
-      "qr": "pkg:/qr/c.png",
-      "site": "example.com/artist-c"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     },
     {
-      "artist": "Demo Artist C",
-      "title": "Glass Garden",
+      "artist": "TV Gallery",
+      "title": "Sample art",
       "image": "pkg:/art/demo9.jpg",
-      "qr": "pkg:/qr/c.png",
-      "site": "example.com/artist-c"
+      "qr": "pkg:/qr/tv-gallery.png",
+      "site": "lordalokportfolio.github.io/tv-gallery"
     }
   ]
 }

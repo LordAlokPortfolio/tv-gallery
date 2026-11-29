@@ -28,6 +28,7 @@
         <Timer id="fadeDoneTimer" duration="2.2" repeat="false" />
         <Timer id="hideTimer" duration="20" repeat="false" />
         <Timer id="refreshTimer" duration="21600" repeat="true" />
+        <Timer id="launchTimer" duration="8" repeat="false" />
         <PlaylistTask id="playlistTask" />
     </children>
 </component>

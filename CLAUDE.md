@@ -20,9 +20,9 @@ A free Roku app that shows paying artists' work full screen on TVs, with the art
 - The QR link should be a short link with click counts, since there is no scan counter yet.
 
 ## Status
-- Roku app: lints clean with brighterscript. NOT yet tested on a real TV.
+- Roku app: v1.1 tested on Alok's TV (art, credit and QR work, QR scan opens the page). v2 (build 3) adds the launch signal, splash screens and honest sample art whose QR opens the sign-up page; v2 not yet tested on the TV. Lints clean with brighterscript.
 - Page: renders fine on a phone. `CONFIG.contactEmail` is set to a project-only iCloud Hide My Email alias (Alok's real address stays private; never put it in the repo). Payment links are still empty until he makes them.
-- GitHub Pages is not confirmed on yet.
+- GitHub Pages is live.
 - Written, not lawyer-checked: `privacy.html` and `terms.html` (Roku will want a privacy policy URL for a public release). Terms include a refund of unused time if the service shuts down: Alok has not confirmed that choice.
 - Not built yet: artist dashboard, auto-expiry, intake automation.
 
@@ -39,3 +39,10 @@ A free Roku app that shows paying artists' work full screen on TVs, with the art
 - Tag factual claims [Certain], [Likely] or [Guessing]. Say "I don't know" rather than fake confidence.
 - Before coding: state assumptions and the expected outcome. Make surgical changes only, and name anything out of scope instead of touching it.
 - If an idea is weak, say so in the first sentence.
+
+## Roku public review (decided: go for the public Channel Store, not beta)
+- Sources: developer.roku.com certification criteria and publishing guide. Package limit 4 MB, launch within 15 s with a launch signal, splash in 1920x1080 and 1280x720, version raised each build.
+- Biggest open risk: criterion 5.3 says apps may not direct users to exit the app to purchase. A QR that opens an artist's shop could be read that way. Sample art therefore points the QR at our sign-up page. Real artist QRs should open a portfolio or about page, not a checkout. Unconfirmed how Roku reviewers judge this.
+- Open risk: deep linking text says all media types, but Roku's deep linking guide says public apps with video content. App has no video. Static Analysis in the dashboard will show.
+- App name must identify the company; "TV Gallery" alone may need a company or brand suffix. Alok decides.
+- Store assets and the step list are in `store-assets/`. Phone numbers and personal contacts go only in the Roku dashboard, never in the repo.

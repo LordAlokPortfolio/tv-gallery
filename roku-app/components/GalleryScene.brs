@@ -31,8 +31,21 @@ sub init()
     m.refreshTimer.observeField("fire", "onRefresh")
     m.playlistTask.observeField("runs", "onPlaylist")
 
+    m.launchTimer = m.top.findNode("launchTimer")
+    m.launchTimer.observeField("fire", "signalLaunch")
+    m.launchSignaled = false
+    m.launchTimer.control = "start"
+
     m.refreshTimer.control = "start"
     m.playlistTask.control = "RUN"
+end sub
+
+' Tells Roku the first screen is showing (certification launch-time check).
+' Fires when the first image is ready, or after 8 seconds at the latest.
+sub signalLaunch()
+    if m.launchSignaled then return
+    m.launchSignaled = true
+    m.top.signalBeacon("AppLaunchComplete")
 end sub
 
 sub applyConfig()
@@ -95,6 +108,7 @@ sub onWait()
         st = m.pa.loadStatus
         if st = "ready" then
             m.started = true
+            signalLaunch()
             m.zoomA.control = "start"
             showItem(m.pending)
             loadHidden()
