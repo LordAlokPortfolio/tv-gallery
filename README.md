@@ -44,7 +44,7 @@ For the QR code, use a short link from a link-shortener account. It counts the c
 
 You need a Roku with developer mode turned on. Put the contents of `roku-app/` into a zip file, with the file called `manifest` at the very top level of the zip, then upload it on the Roku's developer web page using "Replace with zip". Replacing the app this way removes whatever test app was installed before it.
 
-Letting other people install it means publishing it in the Roku Channel Store, which includes a review by Roku and needs a privacy policy page. That part is not done yet.
+Letting other people install it means publishing it in the Roku Channel Store, which includes a review by Roku. The privacy page (`privacy.html`) and artist terms (`terms.html`) are written, but they are plain-language drafts, so have them checked before charging real money. A beta install with an access code skips the full review.
 
 ## A few rules we are keeping
 
@@ -55,4 +55,4 @@ Letting other people install it means publishing it in the Roku Channel Store, w
 
 ## Not built yet
 
-A privacy policy and terms page, a place where artists can log in and see their scan counts, automatic removal when someone's year runs out, and a faster way to take in new artists. For now those are done by hand, which is fine for the first handful of artists.
+A place where artists can log in and see their scan counts, automatic removal when someone's year runs out, and a faster way to take in new artists. For now those are done by hand, which is fine for the first handful of artists.
